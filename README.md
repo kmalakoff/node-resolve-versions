@@ -16,7 +16,7 @@ resolveVersions('12', function (err, versions) {
   assert.equal(versions[0].slice(0, 4), 'v12.');
 });
 
-resolveVersions('>=8', { range: 'major,even' }, function (err, versions) {
+resolveVersions('>=8', { range: 'major,lts' }, function (err, versions) {
   assert.ok(!err, err ? err.message : '');
   assert.ok(versions.length > 1);
 });

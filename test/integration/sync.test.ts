@@ -63,7 +63,7 @@ describe('sync', () => {
     });
 
     it('>=8', () => {
-      const versions = sync('>=8', { range: 'major,even' });
+      const versions = sync('>=8', { range: 'major,lts' });
       assert.ok(versions.length > 1);
     });
 

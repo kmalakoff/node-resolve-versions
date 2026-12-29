@@ -112,7 +112,7 @@ describe('callback', () => {
     });
 
     it('>=8', (done) => {
-      resolveVersions('>=8', { range: 'major,even' }, (err, versions) => {
+      resolveVersions('>=8', { range: 'major,lts' }, (err, versions) => {
         if (err) return done(err);
         const v = versions as string[];
         assert.ok(v.length > 1);
