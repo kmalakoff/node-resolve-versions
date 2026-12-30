@@ -1,5 +1,5 @@
 import NodeSemvers from 'node-semvers';
-import resolveVersions from './resolveVersions.ts';
+import resolveVersions from './resolve-versions.ts';
 
 import type { VersionCallback, VersionDetails, VersionOptions, VersionRecord } from './types.ts';
 

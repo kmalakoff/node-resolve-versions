@@ -1,7 +1,7 @@
 import type NodeSemvers from 'node-semvers';
 
-import resolveExpression from './resolveExpression.ts';
-import sortFunction from './sortFunction.ts';
+import resolveExpression from './resolve-expression.ts';
+import sortFunction from './sort-function.ts';
 
 import type { VersionDetails, VersionOptions, VersionRecord } from './types.ts';
 
